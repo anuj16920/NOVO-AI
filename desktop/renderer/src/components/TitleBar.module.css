@@ -1,0 +1,83 @@
+.bar {
+  height: 40px;
+  background: rgba(8, 8, 14, 0.95);
+  border-bottom: 1px solid var(--nova-border);
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  -webkit-app-region: drag;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 100;
+}
+
+.drag {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.connected    { background: #10b981; box-shadow: 0 0 6px rgba(16,185,129,0.6); }
+.disconnected { background: #ef4444; box-shadow: 0 0 6px rgba(239,68,68,0.6); animation: breathe 1.5s ease-in-out infinite; }
+
+.brand {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sub {
+  font-size: 10px;
+  color: var(--nova-text-muted);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+
+.status {
+  font-size: 11px;
+  -webkit-app-region: no-drag;
+}
+.online  { color: var(--nova-green); }
+.offline { color: var(--nova-red); animation: breathe 1.5s ease-in-out infinite; }
+
+.controls {
+  display: flex;
+  gap: 4px;
+  -webkit-app-region: no-drag;
+}
+
+.btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--nova-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+.btn:hover {
+  background: var(--nova-surface-2);
+  color: var(--nova-text);
+}
+.closeBtn:hover {
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--nova-red);
+}

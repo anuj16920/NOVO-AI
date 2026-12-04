@@ -1,0 +1,89 @@
+.page { padding: 28px 32px; display: flex; flex-direction: column; gap: 24px; height: 100%; overflow-y: auto; }
+.header {}
+.title { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; margin-bottom: 6px; }
+.sub { font-size: 13px; color: var(--nova-text-muted); }
+
+.section {
+  background: var(--nova-surface-2);
+  border: 1px solid var(--nova-border);
+  border-radius: 16px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--nova-text);
+}
+
+/* Health */
+.healthGrid { display: flex; flex-direction: column; gap: 8px; }
+.healthRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: var(--nova-surface);
+  border-radius: 8px;
+}
+.healthLabel { font-size: 13px; color: var(--nova-text-muted); }
+.ok { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--nova-green); }
+.bad { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--nova-red); }
+.modelInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  background: var(--nova-surface);
+  border-radius: 8px;
+}
+.modelLabel { font-size: 12px; color: var(--nova-text-muted); flex-shrink: 0; }
+.modelValue { font-size: 12px; color: var(--nova-cyan); word-break: break-all; }
+
+/* Env table */
+.envTable { display: flex; flex-direction: column; gap: 8px; }
+.envRow {
+  display: grid;
+  grid-template-columns: 260px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: var(--nova-surface);
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+.envKey {
+  font-size: 12px;
+  color: var(--nova-accent);
+  font-family: 'JetBrains Mono', monospace;
+  white-space: nowrap;
+}
+.envDesc { font-size: 12px; color: var(--nova-text-muted); }
+.envDefault { font-size: 11px; color: var(--nova-text-dim); white-space: nowrap; }
+.envSecret {
+  font-size: 11px;
+  color: var(--nova-yellow);
+  background: rgba(245,158,11,0.1);
+  padding: 2px 7px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Examples */
+.examples { display: flex; flex-direction: column; gap: 6px; }
+.example {
+  padding: 9px 14px;
+  background: var(--nova-surface);
+  border: 1px solid var(--nova-border);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--nova-text);
+  font-style: italic;
+}
+.quote { color: var(--nova-text-dim); font-style: normal; }

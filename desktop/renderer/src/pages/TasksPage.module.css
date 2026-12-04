@@ -1,0 +1,47 @@
+.page { padding: 28px 32px; display: flex; flex-direction: column; gap: 20px; height: 100%; overflow-y: auto; }
+.header { display: flex; align-items: center; justify-content: space-between; }
+.title { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; }
+.refreshBtn {
+  background: var(--nova-surface-2);
+  border: 1px solid var(--nova-border);
+  color: var(--nova-text-muted);
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.refreshBtn:hover { background: var(--nova-surface-3); color: var(--nova-text); }
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+.card {
+  background: var(--nova-surface-2);
+  border: 1px solid var(--nova-border);
+  border-radius: 14px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.2s;
+  animation: slide-up 0.2s ease;
+}
+.card:hover { border-color: var(--nova-border-glow); }
+
+.cardHeader { display: flex; align-items: center; justify-content: space-between; }
+.statusBadge { display: flex; align-items: center; gap: 5px; }
+.cardTime { font-size: 11px; color: var(--nova-text-dim); }
+.cardCmd { font-size: 14px; color: var(--nova-text); font-weight: 500; }
+.cardResult { font-size: 13px; color: var(--nova-text-muted); line-height: 1.5; }
+.cardFooter { display: flex; gap: 12px; }
+.cardMeta { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--nova-text-dim); }
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 48px;
+  color: var(--nova-text-dim);
+  font-size: 14px;
+  opacity: 0.5;
+}
+.spin { animation: spin-slow 1s linear infinite; }

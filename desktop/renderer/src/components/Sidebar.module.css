@@ -1,0 +1,90 @@
+.sidebar {
+  width: var(--sidebar-w);
+  background: var(--nova-surface);
+  border-right: 1px solid var(--nova-border);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  padding: 12px 8px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.logoIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--grad-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 4px 16px rgba(99,102,241,0.3);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: var(--nova-text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.link:hover {
+  background: var(--nova-surface-2);
+  color: var(--nova-text);
+}
+.active {
+  background: var(--nova-accent-glow) !important;
+  color: var(--nova-accent) !important;
+  border: 1px solid var(--nova-border-glow);
+}
+
+/* Agent state chip */
+.footer {
+  padding-top: 12px;
+  border-top: 1px solid var(--nova-border);
+}
+
+.stateChip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  background: var(--nova-surface-2);
+  color: var(--nova-text-muted);
+}
+.stateDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.idle      { color: var(--nova-text-muted); }
+.planning  { color: var(--nova-cyan);   animation: breathe 1.2s ease-in-out infinite; }
+.running   { color: var(--nova-accent); animation: breathe 0.8s ease-in-out infinite; }
+.waiting   { color: var(--nova-yellow); animation: breathe 1s ease-in-out infinite; }
+.completed { color: var(--nova-green); }
+.error     { color: var(--nova-red); }

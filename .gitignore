@@ -1,0 +1,30 @@
+# Secrets
+.env
+backend/.env
+*.pem
+*.key
+
+# Local notes containing API keys
+apis.md
+nvidia.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / build
+node_modules/
+dist/
+build/
+desktop/src-tauri/target/
+
+# Local data
+backend/data/*.db
+*.sqlite
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,121 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fade-in 0.2s ease;
+}
+
+.modal {
+  background: var(--nova-surface-2);
+  border: 1px solid var(--nova-border-glow);
+  border-radius: 20px;
+  width: 460px;
+  max-width: 90vw;
+  padding: 28px;
+  box-shadow: var(--shadow-lg), 0 0 60px rgba(239,68,68,0.1);
+  animation: slide-up 0.25s var(--ease-spring);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.riskBadge {
+  width: fit-content;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.actionRow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 11px;
+  color: var(--nova-text-muted);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.value {
+  font-size: 14px;
+  color: var(--nova-text);
+}
+
+.args {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.code {
+  background: var(--nova-surface);
+  border: 1px solid var(--nova-border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12px;
+  color: var(--nova-cyan);
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.footer {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.cancelBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: var(--nova-surface-3);
+  color: var(--nova-text-muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+.cancelBtn:hover {
+  background: rgba(239,68,68,0.15);
+  color: var(--nova-red);
+}
+
+.confirmBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background: var(--grad-primary);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(99,102,241,0.35);
+}
+.confirmBtn:hover {
+  box-shadow: 0 6px 24px rgba(99,102,241,0.5);
+  transform: translateY(-1px);
+}

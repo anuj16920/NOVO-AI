@@ -1,0 +1,199 @@
+.page {
+  display: flex;
+  height: 100%;
+  gap: 24px;
+}
+
+.sidebar {
+  width: 320px;
+  background: var(--surface-light);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  padding: 20px;
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--border);
+}
+
+.taskList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.taskItem {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.taskItem:hover {
+  border-color: var(--primary-dark);
+}
+
+.taskItem.active {
+  border-color: var(--primary);
+  background: rgba(0, 255, 204, 0.05);
+}
+
+.taskHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.success { color: var(--success); }
+.error { color: var(--error); }
+.running { color: var(--primary); }
+
+.taskTime {
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+
+.taskRequest {
+  margin: 0 0 8px 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.stepCount {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  background: var(--background);
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.emptyContent {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-dim);
+}
+
+.emptyIcon {
+  opacity: 0.2;
+  margin-bottom: 16px;
+}
+
+.timeline {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.timelineTitle {
+  margin: 0 0 24px 0;
+  font-weight: 500;
+}
+
+.timelineList {
+  position: relative;
+  padding-left: 20px;
+}
+
+.timelineList::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 3px;
+  width: 2px;
+  background: var(--border);
+}
+
+.timelineStep {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.timelineDot {
+  position: absolute;
+  left: -20px;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+  transform: translateX(-3px);
+}
+
+.timelineDotFinal {
+  position: absolute;
+  left: -20px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--success);
+  transform: translateX(-5px);
+  border: 2px solid var(--background);
+}
+
+.timelineContent {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.timelineHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.timelineTool {
+  font-size: 0.8rem;
+  color: var(--primary);
+  font-family: monospace;
+  background: rgba(0, 255, 204, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.timelineTime {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.timelineDesc {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.finalStep .timelineContent {
+  background: rgba(0, 255, 136, 0.05);
+  border-color: rgba(0, 255, 136, 0.2);
+}
+
+.timelineFinalResult {
+  margin: 0;
+  font-weight: 500;
+  color: var(--text);
+}
